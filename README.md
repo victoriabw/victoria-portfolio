@@ -12,7 +12,7 @@ Run locally with `python3 -m http.server 8000`.
 
 ## Deployment
 
-Connect this repository to the existing Vercel portfolio project using the `main` production branch. It is a static website (Other preset, root directory `./`, no build command or environment variables required). The existing portfolio domain is https://victoria-fieldbook-studio.vercel.app.
+The existing Vercel portfolio project uses the `main` production branch for Git-backed deployments. It is a static website (Other preset, root directory `./`, no build command or environment variables required). Primary portfolio domain: https://victoriawang.vercel.app. Existing alias: https://victoria-fieldbook-studio.vercel.app.
 
-The Purple Leopards card links to the separate [public demo repository](https://github.com/victoriabw/purple-leopards-demo). The bundled fictional demo is a fallback until its production URL is confirmed. This repository contains no private couples app database or authentication configuration.
+The Purple Leopards card links to the separate [public demo repository](https://github.com/victoriabw/purple-leopards-demo). The bundled fictional demo opens in an interactive, animated popup directly on the portfolio. This repository contains no private couples app database or authentication configuration.
 
